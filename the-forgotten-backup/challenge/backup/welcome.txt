@@ -1,0 +1,7 @@
+WELCOME TO THE FORGOTTEN BACKUP
+
+This directory contains files recovered from an old Linux server
+
+The administrator left some important information behind
+
+Start by examinig the system logs
